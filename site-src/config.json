@@ -1,0 +1,20 @@
+{
+  "base": "https://31i-bit.github.io/stoat-community-client/",
+  "languages": {
+    "de": "Deutsch",
+    "en": "English",
+    "ar": "العربية",
+    "es": "Español",
+    "fr": "Français",
+    "hi": "हिन्दी",
+    "it": "Italiano",
+    "pl": "Polski",
+    "pt-BR": "Português (Brasil)",
+    "ru": "Русский",
+    "tr": "Türkçe"
+  },
+  "active": [
+    "de",
+    "en"
+  ]
+}
