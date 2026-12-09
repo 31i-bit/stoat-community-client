@@ -13,7 +13,7 @@ template = (SOURCE / "template.html").read_text(encoding="utf-8")
 active = config["active"]
 base = config["base"]
 token = re.compile(r"\[\[([a-z0-9_]+)\]\]")
-dynamic = {"lang", "direction", "canonical", "alternates", "language_links", "asset_prefix"}
+dynamic = {"lang", "direction", "canonical", "alternates", "language_links", "asset_prefix", "current_language"}
 required = set(token.findall(template)) - dynamic
 
 def url(lang):
@@ -34,7 +34,7 @@ def build():
     for lang, data in translations.items():
         values = {k: html.escape(v, quote=True) for k,v in data.items()}
         links = " ".join(f'<a href="{url(other)}" lang="{other}" hreflang="{other}"' + (' aria-current="page"' if other == lang else '') + f'>{html.escape(config["languages"][other])}</a>' for other in active)
-        values.update(lang=lang, direction="rtl" if lang == "ar" else "ltr", canonical=url(lang), alternates=alternates, language_links=links, asset_prefix="" if lang == "de" else "../")
+        values.update(lang=lang, direction="rtl" if lang == "ar" else "ltr", canonical=url(lang), alternates=alternates, language_links=links, current_language=html.escape(config["languages"][lang], quote=True), asset_prefix="" if lang == "de" else "../")
         page = token.sub(lambda m: values[m.group(1)], template)
         if token.search(page):
             raise ValueError(f"{lang}: unresolved token")
