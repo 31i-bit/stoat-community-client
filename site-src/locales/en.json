@@ -82,5 +82,7 @@
   "text_081": "Close",
   "title": "Stoat Desktop Download for Windows – Community Edition by 31i-bit",
   "description": "Stoat download for Windows 10 and 11: independent Community Edition for Stoat Desktop with self-hosted server support, push-to-talk, global hotkeys and H.264/H.265 screen sharing.",
-  "language_label": "Language"
+  "language_label": "Language",
+  "codec_caption": "Video codecs",
+  "codec_alt": "Screenshot of video codec settings"
 }

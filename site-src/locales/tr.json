@@ -82,5 +82,7 @@
   "text_081": "Kapat",
   "title": "Windows için Stoat Desktop indir – 31i-bit Topluluk Sürümü",
   "description": "Windows 10 ve 11 için Stoat indir: kendi sunucunuza bağlanma, bas-konuş, genel kısayollar ve H.264/H.265 ekran paylaşımı sunan bağımsız topluluk istemcisi.",
-  "language_label": "Dil"
+  "language_label": "Dil",
+  "codec_caption": "Video kodekleri",
+  "codec_alt": "Video kodek ayarlarının ekran görüntüsü"
 }

@@ -82,5 +82,7 @@
   "text_081": "Zamknij",
   "title": "Stoat Desktop – pobierz dla Windows | Edycja społecznościowa 31i-bit",
   "description": "Pobierz Stoat dla Windows 10 i 11: niezależny klient społecznościowy z obsługą własnych serwerów, PTT, globalnych skrótów i udostępniania ekranu H.264/H.265.",
-  "language_label": "Język"
+  "language_label": "Język",
+  "codec_caption": "Kodeki wideo",
+  "codec_alt": "Zrzut ekranu ustawień kodeków wideo"
 }

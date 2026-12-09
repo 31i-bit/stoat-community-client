@@ -82,5 +82,7 @@
   "text_081": "Cerrar",
   "title": "Descargar Stoat Desktop para Windows – Edición comunitaria de 31i-bit",
   "description": "Descarga Stoat para Windows 10 y 11: cliente comunitario independiente con autoalojamiento, PTT, atajos globales y pantalla compartida H.264/H.265.",
-  "language_label": "Idioma"
+  "language_label": "Idioma",
+  "codec_caption": "Códecs de vídeo",
+  "codec_alt": "Captura de la configuración de códecs de vídeo"
 }
