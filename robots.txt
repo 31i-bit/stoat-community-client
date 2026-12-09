@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
-
+Disallow: /stoat-community-client/site-src/
+Disallow: /stoat-community-client/scripts/
 Sitemap: https://31i-bit.github.io/stoat-community-client/sitemap.xml
