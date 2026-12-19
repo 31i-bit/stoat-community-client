@@ -61,7 +61,7 @@ scripts/profiles.yml</code></pre></li>
 <li>Ajuste as taxas de bits em profiles.yml se necessário. Use a versão real do for-web instalado em vez da versão de exemplo. Verifique primeiro e depois aplique.<pre><code>python3 scripts/patch-screenshare.py v0.19.1 --check
 python3 scripts/patch-screenshare.py v0.19.1</code></pre></li>
 <li>Recarregue o cliente (CE: Ctrl+F5). Para desfazer, restaure o backup completo de web-custom. Verifique a compatibilidade após atualizações do frontend.</li></ol></details></article>
-<article class="toolbox-card" style="margin-top:16px"><div><h3>Página de login personalizada</h3><p>Seu próprio logotipo, saudação e textos e links opcionais. Sem recompilar o frontend.</p><p class="toolbox-compat">Modelo baseado no for-web 0.19.1. O seletor CSS depende da versão.</p></div>
+<article class="toolbox-card" style="margin-top:16px"><div><h3>Personalize o login e a página inicial</h3><p>Adicione seu logotipo e uma saudação ao login. Na página inicial, altere separadamente o título e os cartões de doações e comentários.</p><p class="toolbox-compat">Modelo baseado no for-web 0.19.1. O seletor CSS depende da versão.</p></div>
 <div class="actions"><a class="btn alt" href="../tools/login/patch-login.py" download>patch-login.py</a><a class="btn alt" href="../tools/login/custom.css" download>custom.css</a><a class="btn alt" href="../tools/login/custom.js" download>custom.js</a></div>
 <details class="toolbox-guide"><summary>Instalação e restauração</summary><ol>
 <li>Requer Docker Compose e uma cópia atual do frontend já servida de web-custom. Coloque patch-login.py em scripts e custom.css, custom.js e seu logo.jpg em web-custom/assets/custom.<pre><code>scripts/patch-login.py
@@ -69,7 +69,7 @@ web-custom/assets/custom/
   custom.css
   custom.js
   logo.jpg</code></pre></li>
-<li>Personalize a saudação e o logotipo em custom.css e as opções em custom.js, se desejar. Links e idioma permanecem inalterados por padrão. No diretório do Stoat, verifique primeiro e depois aplique.<pre><code>python3 scripts/patch-login.py --check
+<li>Edite o logotipo e a saudação em custom.css. Em custom.js, options controla o login e home a página inicial. Defina title para o título. Para cada cartão que quiser substituir (donation ou feedback), preencha url (HTTPS), label e description. Deixe os campos em branco para manter os originais. Confira as duas páginas após as atualizações. No diretório do Stoat, verifique antes de aplicar.<pre><code>python3 scripts/patch-login.py --check
 python3 scripts/patch-login.py --title "Private Community"</code></pre></li>
 <li>Recarregue o cliente (CE: Ctrl+F5). Para desfazer, copie index.html.before-login-patch para index.html ou restaure o frontend original. Verifique o seletor e reaplique após atualizações.</li></ol></details></article>
 <article class="toolbox-card" style="margin-top:16px"><div class="toolbox-head"><div><h3>Sons personalizados do Stoat</h3><p>Substitua oito sons de eventos silenciosos ou indesejados por seus próprios arquivos WAV. As preferências individuais de áudio são preservadas; não é necessário recompilar o frontend.</p><p class="toolbox-compat">Método testado no for-web 0.19.1. O script verifica a estrutura do bundle e interrompe a execução se houver diferenças.</p></div><a class="btn alt" href="../tools/patch-sounds.py" download>Baixar patch de sons</a></div>

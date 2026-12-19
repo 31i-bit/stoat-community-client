@@ -61,7 +61,7 @@ scripts/profiles.yml</code></pre></li>
 <li>عدّل معدلات البت في profiles.yml عند الحاجة. استخدم الإصدار المثبت من for-web بدلاً من الإصدار المثال. افحص أولاً ثم طبّق.<pre><code>python3 scripts/patch-screenshare.py v0.19.1 --check
 python3 scripts/patch-screenshare.py v0.19.1</code></pre></li>
 <li>أعد تحميل العميل (CE: Ctrl+F5). للتراجع استعد النسخة الاحتياطية الكاملة من web-custom. تحقق من التوافق بعد تحديث الواجهة.</li></ol></details></article>
-<article class="toolbox-card" style="margin-top:16px"><div><h3>صفحة تسجيل دخول مخصصة</h3><p>شعار وترحيب خاصان بك ونصوص وروابط اختيارية، دون إعادة بناء الواجهة.</p><p class="toolbox-compat">القالب مبني على for-web 0.19.1. يعتمد محدد CSS على الإصدار.</p></div>
+<article class="toolbox-card" style="margin-top:16px"><div><h3>تخصيص صفحتي تسجيل الدخول والرئيسية</h3><p>أضف شعارك ورسالة ترحيب إلى صفحة تسجيل الدخول. يمكنك تغيير عنوان الصفحة الرئيسية وبطاقتي التبرع والملاحظات كلًّا على حدة.</p><p class="toolbox-compat">القالب مبني على for-web 0.19.1. يعتمد محدد CSS على الإصدار.</p></div>
 <div class="actions"><a class="btn alt" href="../tools/login/patch-login.py" download>patch-login.py</a><a class="btn alt" href="../tools/login/custom.css" download>custom.css</a><a class="btn alt" href="../tools/login/custom.js" download>custom.js</a></div>
 <details class="toolbox-guide"><summary>التثبيت والتراجع</summary><ol>
 <li>يتطلب Docker Compose ونسخة حديثة من الواجهة تُقدَّم بالفعل من web-custom. ضع patch-login.py في المجلد scripts، وضع custom.css وcustom.js وصورتك logo.jpg في web-custom/assets/custom.<pre><code>scripts/patch-login.py
@@ -69,7 +69,7 @@ web-custom/assets/custom/
   custom.css
   custom.js
   logo.jpg</code></pre></li>
-<li>عدّل الترحيب والشعار في custom.css والإعدادات الاختيارية في custom.js. لا تتغير الروابط واللغة افتراضياً. من مجلد Stoat افحص أولاً ثم طبّق.<pre><code>python3 scripts/patch-login.py --check
+<li>عدّل الشعار والترحيب في custom.css. في custom.js يتحكم options بصفحة الدخول وhome بالصفحة الرئيسية. اكتب العنوان في title. لكل بطاقة تريد استبدالها (donation أو feedback)، أدخل url (HTTPS) وlabel وdescription. اترك الحقول فارغة للاحتفاظ بالأصل. راجع الصفحتين بعد التحديث. من مجلد Stoat، تحقّق أولًا ثم طبّق التغييرات.<pre><code>python3 scripts/patch-login.py --check
 python3 scripts/patch-login.py --title "Private Community"</code></pre></li>
 <li>أعد تحميل العميل (CE: Ctrl+F5). للتراجع انسخ index.html.before-login-patch إلى index.html أو استعد نسخة الواجهة الأصلية. تحقق من المحدد وأعد التطبيق بعد التحديثات.</li></ol></details></article>
 <article class="toolbox-card" style="margin-top:16px"><div class="toolbox-head"><div><h3>أصوات Stoat مخصصة</h3><p>استبدل ثمانية أصوات صامتة أو غير مرغوب فيها بملفات WAV الخاصة بك. تبقى إعدادات الأصوات الفردية محفوظة، ولا يلزم إعادة بناء الواجهة.</p><p class="toolbox-compat">جُرّبت الطريقة على for-web 0.19.1. يتحقق البرنامج النصي من بنية الحزمة ويتوقف عند وجود اختلافات.</p></div><a class="btn alt" href="../tools/patch-sounds.py" download>تنزيل تصحيح الأصوات</a></div>

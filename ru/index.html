@@ -61,7 +61,7 @@ scripts/profiles.yml</code></pre></li>
 <li>При необходимости измените битрейты в profiles.yml. Укажите установленную версию for-web вместо примера. Сначала проверьте, затем примените патч.<pre><code>python3 scripts/patch-screenshare.py v0.19.1 --check
 python3 scripts/patch-screenshare.py v0.19.1</code></pre></li>
 <li>Перезагрузите клиент (CE: Ctrl+F5). Для отмены восстановите полную резервную копию web-custom. После обновления фронтенда проверьте совместимость.</li></ol></details></article>
-<article class="toolbox-card" style="margin-top:16px"><div><h3>Собственная страница входа</h3><p>Ваш логотип, приветствие и необязательные тексты и ссылки. Без пересборки фронтенда.</p><p class="toolbox-compat">Шаблон основан на for-web 0.19.1. Селектор CSS зависит от версии.</p></div>
+<article class="toolbox-card" style="margin-top:16px"><div><h3>Настройка входа и главной страницы</h3><p>Добавьте логотип и приветствие на страницу входа. На главной странице можно отдельно заменить заголовок и плитки пожертвований и обратной связи.</p><p class="toolbox-compat">Шаблон основан на for-web 0.19.1. Селектор CSS зависит от версии.</p></div>
 <div class="actions"><a class="btn alt" href="../tools/login/patch-login.py" download>patch-login.py</a><a class="btn alt" href="../tools/login/custom.css" download>custom.css</a><a class="btn alt" href="../tools/login/custom.js" download>custom.js</a></div>
 <details class="toolbox-guide"><summary>Установка и восстановление</summary><ol>
 <li>Нужны Docker Compose и актуальная копия фронтенда, уже обслуживаемая из web-custom. Поместите patch-login.py в scripts, а custom.css, custom.js и собственный logo.jpg в web-custom/assets/custom.<pre><code>scripts/patch-login.py
@@ -69,7 +69,7 @@ web-custom/assets/custom/
   custom.css
   custom.js
   logo.jpg</code></pre></li>
-<li>Измените приветствие и логотип в custom.css, при необходимости — настройки в custom.js. По умолчанию ссылки и язык не меняются. В каталоге Stoat сначала проверьте, затем примените патч.<pre><code>python3 scripts/patch-login.py --check
+<li>Измените логотип и приветствие в custom.css. В custom.js раздел options отвечает за вход, а home — за главную страницу. Задайте заголовок в title. Для каждой заменяемой плитки (donation или feedback) заполните url (HTTPS), label и description. Оставьте поля пустыми, чтобы сохранить оригинал. После обновления проверьте обе страницы. В каталоге Stoat сначала выполните проверку, затем примените изменения.<pre><code>python3 scripts/patch-login.py --check
 python3 scripts/patch-login.py --title "Private Community"</code></pre></li>
 <li>Перезагрузите клиент (CE: Ctrl+F5). Для отмены скопируйте index.html.before-login-patch в index.html или восстановите исходный фронтенд. После обновления проверьте селектор и примените патч снова.</li></ol></details></article>
 <article class="toolbox-card" style="margin-top:16px"><div class="toolbox-head"><div><h3>Свои звуки Stoat</h3><p>Замените восемь беззвучных или нежелательных звуков событий собственными WAV-файлами. Индивидуальные настройки звука сохраняются; пересборка фронтенда не требуется.</p><p class="toolbox-compat">Метод проверен на for-web 0.19.1. Скрипт проверяет структуру пакета и останавливается при несовпадениях.</p></div><a class="btn alt" href="../tools/patch-sounds.py" download>Скачать звуковой патч</a></div>

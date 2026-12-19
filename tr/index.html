@@ -61,7 +61,7 @@ scripts/profiles.yml</code></pre></li>
 <li>Gerekirse profiles.yml içinde bit hızlarını ayarlayın. Örnek sürüm yerine gerçekten kurulu for-web sürümünü kullanın. Önce kontrol edin, sonra uygulayın.<pre><code>python3 scripts/patch-screenshare.py v0.19.1 --check
 python3 scripts/patch-screenshare.py v0.19.1</code></pre></li>
 <li>İstemciyi yeniden yükleyin (CE: Ctrl+F5). Geri almak için web-custom tam yedeğini geri yükleyin. Ön yüz güncellemelerinden sonra uyumluluğu kontrol edin.</li></ol></details></article>
-<article class="toolbox-card" style="margin-top:16px"><div><h3>Özel giriş sayfası</h3><p>Kendi logonuz, karşılama mesajınız ve isteğe bağlı metinler ve bağlantılar. Ön yüzü yeniden derlemek gerekmez.</p><p class="toolbox-compat">Şablon for-web 0.19.1 tabanlıdır. CSS seçicisi sürüme bağlıdır.</p></div>
+<article class="toolbox-card" style="margin-top:16px"><div><h3>Giriş ve ana sayfayı özelleştirin</h3><p>Giriş sayfasına logonuzu ve karşılama mesajınızı ekleyin. Ana sayfadaki başlığı, bağış ve geri bildirim kartlarını ayrı ayrı değiştirebilirsiniz.</p><p class="toolbox-compat">Şablon for-web 0.19.1 tabanlıdır. CSS seçicisi sürüme bağlıdır.</p></div>
 <div class="actions"><a class="btn alt" href="../tools/login/patch-login.py" download>patch-login.py</a><a class="btn alt" href="../tools/login/custom.css" download>custom.css</a><a class="btn alt" href="../tools/login/custom.js" download>custom.js</a></div>
 <details class="toolbox-guide"><summary>Kurulum ve geri alma</summary><ol>
 <li>Docker Compose ve web-custom üzerinden zaten sunulan güncel bir ön yüz kopyası gerekir. patch-login.py dosyasını scripts alt dizinine, custom.css, custom.js ve kendi logo.jpg dosyanızı web-custom/assets/custom içine yerleştirin.<pre><code>scripts/patch-login.py
@@ -69,7 +69,7 @@ web-custom/assets/custom/
   custom.css
   custom.js
   logo.jpg</code></pre></li>
-<li>custom.css içinde karşılama mesajını ve logoyu, gerekirse custom.js içindeki seçenekleri düzenleyin. Bağlantılar ve dil varsayılan olarak değişmez. Stoat dizininde önce kontrol edin, sonra uygulayın.<pre><code>python3 scripts/patch-login.py --check
+<li>Logoyu ve karşılama mesajını custom.css dosyasında düzenleyin. custom.js içinde options giriş sayfasını, home ise ana sayfayı yönetir. Başlık için title alanını doldurun. Değiştireceğiniz her kart için (donation veya feedback) url (HTTPS), label ve description alanlarını doldurun. Aslını korumak için alanları boş bırakın. Güncellemelerden sonra iki sayfayı da kontrol edin. Stoat dizininde önce kontrol edin, ardından uygulayın.<pre><code>python3 scripts/patch-login.py --check
 python3 scripts/patch-login.py --title "Private Community"</code></pre></li>
 <li>İstemciyi yeniden yükleyin (CE: Ctrl+F5). Geri almak için index.html.before-login-patch dosyasını index.html olarak kopyalayın veya özgün ön yüzü geri yükleyin. Güncellemelerden sonra seçiciyi kontrol edin ve yeniden uygulayın.</li></ol></details></article>
 <article class="toolbox-card" style="margin-top:16px"><div class="toolbox-head"><div><h3>Özel Stoat sesleri</h3><p>Sekiz sessiz veya istenmeyen olay sesini kendi WAV dosyalarınızla değiştirin. Bireysel ses ayarları korunur; ön yüzü yeniden derlemeye gerek yoktur.</p><p class="toolbox-compat">Yöntem for-web 0.19.1 ile denendi. Betik paket yapısını kontrol eder ve farklılık olduğunda durur.</p></div><a class="btn alt" href="../tools/patch-sounds.py" download>Ses yamasını indir</a></div>

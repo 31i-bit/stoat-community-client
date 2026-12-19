@@ -61,7 +61,7 @@ scripts/profiles.yml</code></pre></li>
 <li>ज़रूरत हो तो profiles.yml में बिटरेट बदलें। उदाहरण के बजाय इंस्टॉल किया गया for-web संस्करण इस्तेमाल करें। पहले जाँचें, फिर लागू करें।<pre><code>python3 scripts/patch-screenshare.py v0.19.1 --check
 python3 scripts/patch-screenshare.py v0.19.1</code></pre></li>
 <li>क्लाइंट पुनः लोड करें (CE: Ctrl+F5)। वापस जाने के लिए web-custom का पूरा बैकअप बहाल करें। फ्रंटएंड अपडेट के बाद संगतता फिर जाँचें।</li></ol></details></article>
-<article class="toolbox-card" style="margin-top:16px"><div><h3>अपना लॉगिन पेज</h3><p>अपना लोगो, स्वागत संदेश और वैकल्पिक टेक्स्ट व लिंक। फ्रंटएंड को दोबारा बनाने की ज़रूरत नहीं।</p><p class="toolbox-compat">टेम्पलेट for-web 0.19.1 पर आधारित है। CSS सेलेक्टर संस्करण पर निर्भर है।</p></div>
+<article class="toolbox-card" style="margin-top:16px"><div><h3>लॉगिन और होम पेज बदलें</h3><p>लॉगिन पेज पर अपना लोगो और स्वागत संदेश जोड़ें। होम पेज का शीर्षक, दान कार्ड और फ़ीडबैक कार्ड अलग-अलग बदलें।</p><p class="toolbox-compat">टेम्पलेट for-web 0.19.1 पर आधारित है। CSS सेलेक्टर संस्करण पर निर्भर है।</p></div>
 <div class="actions"><a class="btn alt" href="../tools/login/patch-login.py" download>patch-login.py</a><a class="btn alt" href="../tools/login/custom.css" download>custom.css</a><a class="btn alt" href="../tools/login/custom.js" download>custom.js</a></div>
 <details class="toolbox-guide"><summary>इंस्टॉलेशन और वापस लौटाना</summary><ol>
 <li>Docker Compose और web-custom से पहले से उपलब्ध वर्तमान फ्रंटएंड कॉपी चाहिए। patch-login.py को scripts में और custom.css, custom.js व अपना logo.jpg को web-custom/assets/custom में रखें।<pre><code>scripts/patch-login.py
@@ -69,7 +69,7 @@ web-custom/assets/custom/
   custom.css
   custom.js
   logo.jpg</code></pre></li>
-<li>custom.css में स्वागत संदेश और लोगो तथा आवश्यकता अनुसार custom.js में विकल्प बदलें। डिफ़ॉल्ट रूप से लिंक और भाषा नहीं बदलते। Stoat डायरेक्टरी से पहले जाँचें, फिर लागू करें।<pre><code>python3 scripts/patch-login.py --check
+<li>custom.css में लोगो और स्वागत संदेश बदलें। custom.js में options से लॉगिन और home से होम पेज की सेटिंग बदलें। शीर्षक के लिए title भरें। जिस कार्ड को बदलना है (donation या feedback), उसके लिए url (HTTPS), label और description भरें। मूल रूप बनाए रखने के लिए फ़ील्ड खाली छोड़ें। अपडेट के बाद दोनों पेज जाँचें। Stoat फ़ोल्डर में पहले जाँचें, फिर बदलाव लागू करें।<pre><code>python3 scripts/patch-login.py --check
 python3 scripts/patch-login.py --title "Private Community"</code></pre></li>
 <li>क्लाइंट को पुनः लोड करें (CE: Ctrl+F5)। बदलाव वापस लेने के लिए index.html.before-login-patch को index.html पर कॉपी करें या मूल फ्रंटएंड बहाल करें। अपडेट के बाद सेलेक्टर जाँचें और फिर लागू करें।</li></ol></details></article>
 <article class="toolbox-card" style="margin-top:16px"><div class="toolbox-head"><div><h3>अपनी पसंद की Stoat ध्वनियाँ</h3><p>आठ मौन या अवांछित इवेंट ध्वनियों को अपनी WAV फ़ाइलों से बदलें। व्यक्तिगत ध्वनि सेटिंग बनी रहती हैं; फ्रंटएंड को दोबारा बिल्ड करने की ज़रूरत नहीं है।</p><p class="toolbox-compat">तरीका for-web 0.19.1 पर आज़माया गया है। स्क्रिप्ट बंडल की संरचना जाँचती है और अंतर मिलने पर रुक जाती है।</p></div><a class="btn alt" href="../tools/patch-sounds.py" download>ध्वनि पैच डाउनलोड करें</a></div>
