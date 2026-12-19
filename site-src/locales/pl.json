@@ -96,5 +96,11 @@
   "toolbox_step2": "Zamontuj katalog tylko do odczytu w usłudze Caddy w Docker Compose. W Caddyfile dodaj poniższą ścieżkę wewnątrz bloku witryny Stoat przed ogólną obsługą frontendu. Sprawdź konfigurację i utwórz ponownie wyłącznie Caddy, gdy krótka przerwa jest dopuszczalna.",
   "toolbox_step3": "Skrypt wymaga Python 3 i trwałej kopii frontendu udostępnianej przez serwer WWW (domyślnie web-custom). Jeśli używasz innego katalogu, podaj jego ścieżkę jako argument. Uruchom po pozostałych poprawkach webowych.",
   "toolbox_step4": "Przeładuj klienta (CE: Ctrl+F5) i wypróbuj dźwięki w ustawieniach audio. Następnie możesz dowolnie zmieniać WAV. Ponownie zastosuj poprawkę po aktualizacji frontendu.",
-  "toolbox_rollback": "Aby cofnąć zmiany, przywróć kopie .before-sound-patch plików JavaScript i service worker dla tego samego pakietu lub wdróż oryginalny frontend. Zrób kopię zapasową przed zmianami."
+  "toolbox_rollback": "Aby cofnąć zmiany, przywróć kopie .before-sound-patch plików JavaScript i service worker dla tego samego pakietu lub wdróż oryginalny frontend. Zrób kopię zapasową przed zmianami.",
+  "toolbox_login_title": "Własna strona logowania",
+  "toolbox_login_copy": "Własne logo, powitanie oraz opcjonalne teksty i linki. Bez ponownej kompilacji frontendu.",
+  "toolbox_login_compat": "Szablon oparty na for-web 0.19.1. Selektor CSS zależy od wersji.",
+  "toolbox_login_step1": "Wymaga Docker Compose i aktualnej kopii frontendu już udostępnianej z web-custom. Umieść patch-login.py w scripts, a custom.css, custom.js i własne logo.jpg w web-custom/assets/custom.",
+  "toolbox_login_step2": "Dostosuj powitanie i logo w custom.css oraz opcje w custom.js. Domyślnie linki i język się nie zmieniają. W katalogu Stoat najpierw sprawdź, a następnie zastosuj poprawkę.",
+  "toolbox_login_step3": "Przeładuj klienta (CE: Ctrl+F5). Aby cofnąć zmiany, skopiuj index.html.before-login-patch do index.html lub przywróć oryginalny frontend. Po aktualizacji sprawdź selektor i zastosuj poprawkę ponownie."
 }

@@ -96,5 +96,11 @@
   "toolbox_step2": "Monta la directory in sola lettura nel servizio Caddy di Docker Compose. Nel Caddyfile aggiungi il seguente percorso nel blocco del sito Stoat prima del gestore generale del frontend. Verifica la configurazione e ricrea soltanto Caddy quando è accettabile una breve interruzione.",
   "toolbox_step3": "Lo script richiede Python 3 e una copia persistente del frontend servita dal tuo web server (web-custom per impostazione predefinita). Se la directory è diversa, passa il percorso come argomento. Eseguilo dopo le altre patch web.",
   "toolbox_step4": "Ricarica il client (CE: Ctrl+F5) e prova i suoni nelle impostazioni audio. In seguito puoi cambiare i file WAV a piacere. Riapplica la patch dopo gli aggiornamenti del frontend.",
-  "toolbox_rollback": "Per annullare, ripristina i backup .before-sound-patch di JavaScript e service worker relativi allo stesso bundle oppure ridistribuisci il frontend originale. Esegui un backup prima di modificare."
+  "toolbox_rollback": "Per annullare, ripristina i backup .before-sound-patch di JavaScript e service worker relativi allo stesso bundle oppure ridistribuisci il frontend originale. Esegui un backup prima di modificare.",
+  "toolbox_login_title": "Pagina di accesso personalizzata",
+  "toolbox_login_copy": "Il tuo logo, saluto e testi e link facoltativi. Nessuna ricompilazione del frontend.",
+  "toolbox_login_compat": "Modello basato su for-web 0.19.1. Il selettore CSS dipende dalla versione.",
+  "toolbox_login_step1": "Richiede Docker Compose e una copia aggiornata del frontend già servita da web-custom. Metti patch-login.py in scripts e custom.css, custom.js e il tuo logo.jpg in web-custom/assets/custom.",
+  "toolbox_login_step2": "Personalizza saluto e logo in custom.css e, se necessario, le opzioni in custom.js. Link e lingua restano invariati per impostazione predefinita. Dalla directory di Stoat, verifica prima e poi applica.",
+  "toolbox_login_step3": "Ricarica il client (CE: Ctrl+F5). Per annullare, copia index.html.before-login-patch in index.html o ripristina il frontend originale. Verifica il selettore e riapplica dopo gli aggiornamenti."
 }

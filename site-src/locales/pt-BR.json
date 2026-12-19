@@ -96,5 +96,11 @@
   "toolbox_step2": "Monte o diretório como somente leitura no serviço Caddy do Docker Compose. No Caddyfile, adicione o caminho a seguir dentro do bloco do site Stoat, antes do manipulador geral do frontend. Valide a configuração e recrie apenas o Caddy quando uma breve interrupção for aceitável.",
   "toolbox_step3": "O script requer Python 3 e uma cópia persistente do frontend servida pelo seu servidor web (web-custom por padrão). Se usar outro diretório, informe o caminho como argumento. Execute após os outros patches web.",
   "toolbox_step4": "Recarregue o cliente (CE: Ctrl+F5) e teste os sons nas configurações de áudio. Depois, altere os WAV como desejar. Reaplique o patch após atualizações do frontend.",
-  "toolbox_rollback": "Para desfazer, restaure os backups .before-sound-patch do JavaScript e do service worker do mesmo bundle ou implante novamente o frontend original. Faça backup antes das alterações."
+  "toolbox_rollback": "Para desfazer, restaure os backups .before-sound-patch do JavaScript e do service worker do mesmo bundle ou implante novamente o frontend original. Faça backup antes das alterações.",
+  "toolbox_login_title": "Página de login personalizada",
+  "toolbox_login_copy": "Seu próprio logotipo, saudação e textos e links opcionais. Sem recompilar o frontend.",
+  "toolbox_login_compat": "Modelo baseado no for-web 0.19.1. O seletor CSS depende da versão.",
+  "toolbox_login_step1": "Requer Docker Compose e uma cópia atual do frontend já servida de web-custom. Coloque patch-login.py em scripts e custom.css, custom.js e seu logo.jpg em web-custom/assets/custom.",
+  "toolbox_login_step2": "Personalize a saudação e o logotipo em custom.css e as opções em custom.js, se desejar. Links e idioma permanecem inalterados por padrão. No diretório do Stoat, verifique primeiro e depois aplique.",
+  "toolbox_login_step3": "Recarregue o cliente (CE: Ctrl+F5). Para desfazer, copie index.html.before-login-patch para index.html ou restaure o frontend original. Verifique o seletor e reaplique após atualizações."
 }

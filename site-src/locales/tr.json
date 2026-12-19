@@ -96,5 +96,11 @@
   "toolbox_step2": "Docker Compose dosyasındaki Caddy hizmetine dizini salt okunur olarak bağlayın. Caddyfile içinde Stoat site bloğuna genel ön yüz işleyicisinden önce aşağıdaki yolu ekleyin. Yapılandırmayı doğrulayın ve kısa kesinti kabul edilebilir olduğunda yalnızca Caddy'yi yeniden oluşturun.",
   "toolbox_step3": "Betik Python 3 ve web sunucunuzun sunduğu kalıcı bir ön yüz kopyası (varsayılan web-custom) gerektirir. Başka dizin kullanıyorsanız yolunu argüman olarak verin. Diğer web yamalarından sonra çalıştırın.",
   "toolbox_step4": "İstemciyi yeniden yükleyin (CE: Ctrl+F5) ve ses ayarlarında sesleri deneyin. Ardından WAV dosyalarını istediğiniz gibi değiştirebilirsiniz. Ön yüz güncellemelerinden sonra yamayı yeniden uygulayın.",
-  "toolbox_rollback": "Geri almak için aynı paketin JavaScript ve service worker .before-sound-patch yedeklerini geri yükleyin veya özgün ön yüzü yeniden dağıtın. Değişikliklerden önce yedek alın."
+  "toolbox_rollback": "Geri almak için aynı paketin JavaScript ve service worker .before-sound-patch yedeklerini geri yükleyin veya özgün ön yüzü yeniden dağıtın. Değişikliklerden önce yedek alın.",
+  "toolbox_login_title": "Özel giriş sayfası",
+  "toolbox_login_copy": "Kendi logonuz, karşılama mesajınız ve isteğe bağlı metinler ve bağlantılar. Ön yüzü yeniden derlemek gerekmez.",
+  "toolbox_login_compat": "Şablon for-web 0.19.1 tabanlıdır. CSS seçicisi sürüme bağlıdır.",
+  "toolbox_login_step1": "Docker Compose ve web-custom üzerinden zaten sunulan güncel bir ön yüz kopyası gerekir. patch-login.py dosyasını scripts alt dizinine, custom.css, custom.js ve kendi logo.jpg dosyanızı web-custom/assets/custom içine yerleştirin.",
+  "toolbox_login_step2": "custom.css içinde karşılama mesajını ve logoyu, gerekirse custom.js içindeki seçenekleri düzenleyin. Bağlantılar ve dil varsayılan olarak değişmez. Stoat dizininde önce kontrol edin, sonra uygulayın.",
+  "toolbox_login_step3": "İstemciyi yeniden yükleyin (CE: Ctrl+F5). Geri almak için index.html.before-login-patch dosyasını index.html olarak kopyalayın veya özgün ön yüzü geri yükleyin. Güncellemelerden sonra seçiciyi kontrol edin ve yeniden uygulayın."
 }

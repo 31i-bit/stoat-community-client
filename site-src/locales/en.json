@@ -96,5 +96,11 @@
   "toolbox_step2": "Mount the directory read-only in the Caddy service of your Docker Compose file. In the Caddyfile, add the following path inside the Stoat site block before the general frontend handler. Validate the configuration and recreate only Caddy when a short interruption is acceptable.",
   "toolbox_step3": "The script requires Python 3 and a persistent frontend copy served by your web server (web-custom by default). If your directory differs, pass its path as an argument. Run this after other web patches.",
   "toolbox_step4": "Reload the client (CE: Ctrl+F5) and test the sounds in the sound settings. You can then change the WAV files as desired. Reapply the patch after frontend updates.",
-  "toolbox_rollback": "To roll back, restore the JavaScript and service worker .before-sound-patch backups for the same bundle, or redeploy the original frontend. Back up before making changes."
+  "toolbox_rollback": "To roll back, restore the JavaScript and service worker .before-sound-patch backups for the same bundle, or redeploy the original frontend. Back up before making changes.",
+  "toolbox_login_title": "Custom login page",
+  "toolbox_login_copy": "Your own logo, greeting, and optional text and links. No frontend rebuild.",
+  "toolbox_login_compat": "Template based on for-web 0.19.1. The CSS selector is version-dependent.",
+  "toolbox_login_step1": "Requires Docker Compose and a current frontend copy already served from web-custom. Place patch-login.py in the scripts subdirectory, and custom.css, custom.js and your own logo.jpg in web-custom/assets/custom.",
+  "toolbox_login_step2": "Edit the greeting and logo in custom.css and optionally the settings in custom.js. Links and language are unchanged by default. From the Stoat directory, check first, then apply.",
+  "toolbox_login_step3": "Reload the client (CE: Ctrl+F5). To undo, copy index.html.before-login-patch to index.html or restore the original frontend copy. Check the selector and reapply after updates."
 }

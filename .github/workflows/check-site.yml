@@ -11,5 +11,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 scripts/build_site.py
-      - run: python3 -m unittest discover -s scripts -p 'test_sound_patch.py'
+      - run: python3 -m unittest discover -s scripts -p 'test_*_patch.py'
       - run: git diff --exit-code

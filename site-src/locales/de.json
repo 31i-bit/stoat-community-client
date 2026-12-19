@@ -96,5 +96,11 @@
   "toolbox_step2": "Binde das Verzeichnis im Caddy-Dienst deiner Docker-Compose-Datei schreibgeschützt ein. Ergänze im Caddyfile innerhalb der Stoat-Domain vor dem allgemeinen Frontend-Handler den folgenden Pfad. Prüfe die Konfiguration und erstelle nur den Caddy-Container neu, wenn eine kurze Unterbrechung möglich ist.",
   "toolbox_step3": "Das Skript benötigt Python 3 und eine persistente, vom Webserver ausgelieferte Frontend-Kopie (standardmäßig web-custom). Falls dein Verzeichnis anders heißt, gib seinen Pfad als Argument an. Führe es nach anderen Web-Patches aus.",
   "toolbox_step4": "Lade den Client neu (CE: Strg+F5) und teste die Töne in den Soundeinstellungen. Ersetze anschließend die WAV-Dateien nach Belieben. Nach einem Frontend-Update den Patch erneut anwenden.",
-  "toolbox_rollback": "Zur Wiederherstellung die vom Skript erzeugten .before-sound-patch-Sicherungen von JavaScript und Service Worker für dasselbe Bundle zurückkopieren oder das ursprüngliche Frontend neu bereitstellen. Vor Änderungen ein Backup erstellen."
+  "toolbox_rollback": "Zur Wiederherstellung die vom Skript erzeugten .before-sound-patch-Sicherungen von JavaScript und Service Worker für dasselbe Bundle zurückkopieren oder das ursprüngliche Frontend neu bereitstellen. Vor Änderungen ein Backup erstellen.",
+  "toolbox_login_title": "Eigene Anmeldeseite",
+  "toolbox_login_copy": "Individuelles Logo, Begrüßung und optionale Texte und Links. Ohne neuen Frontend-Build.",
+  "toolbox_login_compat": "Vorlage basiert auf for-web 0.19.1. Der CSS-Selektor ist versionsabhängig.",
+  "toolbox_login_step1": "Voraussetzung: Docker Compose und eine aktuelle, bereits ausgelieferte Frontend-Kopie in web-custom. Lege patch-login.py im Unterordner scripts ab, custom.css und custom.js zusammen mit deinem eigenen logo.jpg in web-custom/assets/custom.",
+  "toolbox_login_step2": "Passe Begrüßung und Logo in custom.css sowie bei Bedarf die Optionen in custom.js an. Links und Sprache bleiben standardmäßig unverändert. Im Stoat-Verzeichnis zuerst prüfen, dann anwenden.",
+  "toolbox_login_step3": "Lade den Client neu (CE: Strg+F5). Zur Wiederherstellung kopiere index.html.before-login-patch nach index.html oder stelle die originale Frontend-Kopie wieder her. Nach Updates den Selektor prüfen und erneut anwenden."
 }

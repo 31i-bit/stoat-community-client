@@ -1,0 +1,28 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Login panel selector: verify after every for-web update. */
+.bAVtRN {
+    background: #191919 !important;
+    border: none !important;
+    position: relative;
+}
+.bAVtRN::before {
+    content: "";
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    width: 261px;
+    height: 261px;
+    background: url("/assets/custom/logo.jpg") center / contain no-repeat;
+}
+.bAVtRN::after {
+    content: "Welcome to our community!";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    transform: translateY(-50%);
+    text-align: center;
+    font: 720 43.2px / 46.65px Inter, Inter, sans-serif;
+    color: #eeeeee;
+}
