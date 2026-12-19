@@ -102,5 +102,12 @@
   "toolbox_login_compat": "Şablon for-web 0.19.1 tabanlıdır. CSS seçicisi sürüme bağlıdır.",
   "toolbox_login_step1": "Docker Compose ve web-custom üzerinden zaten sunulan güncel bir ön yüz kopyası gerekir. patch-login.py dosyasını scripts alt dizinine, custom.css, custom.js ve kendi logo.jpg dosyanızı web-custom/assets/custom içine yerleştirin.",
   "toolbox_login_step2": "custom.css içinde karşılama mesajını ve logoyu, gerekirse custom.js içindeki seçenekleri düzenleyin. Bağlantılar ve dil varsayılan olarak değişmez. Stoat dizininde önce kontrol edin, sonra uygulayın.",
-  "toolbox_login_step3": "İstemciyi yeniden yükleyin (CE: Ctrl+F5). Geri almak için index.html.before-login-patch dosyasını index.html olarak kopyalayın veya özgün ön yüzü geri yükleyin. Güncellemelerden sonra seçiciyi kontrol edin ve yeniden uygulayın."
+  "toolbox_login_step3": "İstemciyi yeniden yükleyin (CE: Ctrl+F5). Geri almak için index.html.before-login-patch dosyasını index.html olarak kopyalayın veya özgün ön yüzü geri yükleyin. Güncellemelerden sonra seçiciyi kontrol edin ve yeniden uygulayın.",
+  "toolbox_screen_title": "Genişletilmiş ekran paylaşımı",
+  "toolbox_screen_copy": "Kendi sunucunuz için üç ek kalite profili. Sunucu çözünürlük sınırları korunur; bit hızları yapılandırılabilir.",
+  "toolbox_screen_compat": "Yöntem for-web 0.19.1 üzerinde denenmiştir. Paket yapısı farklıysa betik durur.",
+  "toolbox_screen_step1": "web hizmeti çalışan Docker Compose ve web-custom üzerinden zaten sunulan güncel bir ön yüz kopyası gerekir. web-custom dizininin tamamını yedekleyin. Her iki dosyayı Stoat kurulumundaki scripts alt dizinine yerleştirin.",
+  "toolbox_screen_step2": "Gerekirse profiles.yml içinde bit hızlarını ayarlayın. Örnek sürüm yerine gerçekten kurulu for-web sürümünü kullanın. Önce kontrol edin, sonra uygulayın.",
+  "toolbox_screen_step3": "İstemciyi yeniden yükleyin (CE: Ctrl+F5). Geri almak için web-custom tam yedeğini geri yükleyin. Ön yüz güncellemelerinden sonra uyumluluğu kontrol edin.",
+  "toolbox_patch_order": "Birden fazla yama kullanıyorsanız sırayla uygulayın: ekran paylaşımı → giriş sayfası → sesler. Ekran paylaşımı yaması özgün dosyaları kopyalar ve aksi hâlde önceki paket değişikliklerinin üzerine yazar."
 }

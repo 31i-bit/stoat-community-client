@@ -102,5 +102,12 @@
   "toolbox_login_compat": "Plantilla basada en for-web 0.19.1. El selector CSS depende de la versión.",
   "toolbox_login_step1": "Requiere Docker Compose y una copia actual del frontend ya servida desde web-custom. Guarda patch-login.py en scripts y custom.css, custom.js y tu propio logo.jpg en web-custom/assets/custom.",
   "toolbox_login_step2": "Personaliza el saludo y el logotipo en custom.css y las opciones de custom.js si lo deseas. Los enlaces y el idioma no cambian por defecto. Desde el directorio de Stoat, comprueba primero y luego aplica.",
-  "toolbox_login_step3": "Recarga el cliente (CE: Ctrl+F5). Para revertir, copia index.html.before-login-patch a index.html o restaura el frontend original. Comprueba el selector y vuelve a aplicar tras cada actualización."
+  "toolbox_login_step3": "Recarga el cliente (CE: Ctrl+F5). Para revertir, copia index.html.before-login-patch a index.html o restaura el frontend original. Comprueba el selector y vuelve a aplicar tras cada actualización.",
+  "toolbox_screen_title": "Uso compartido de pantalla ampliado",
+  "toolbox_screen_copy": "Tres perfiles de calidad adicionales para tu instancia. Se respetan los límites de resolución del servidor y las tasas de bits son configurables.",
+  "toolbox_screen_compat": "Método probado en for-web 0.19.1. El script se detiene si cambia la estructura del paquete.",
+  "toolbox_screen_step1": "Requiere Docker Compose con el servicio web activo y una copia actual del frontend ya servida desde web-custom. Haz una copia de seguridad completa de web-custom. Coloca ambos archivos en el subdirectorio scripts de tu instalación Stoat.",
+  "toolbox_screen_step2": "Ajusta las tasas de bits en profiles.yml si lo deseas. Usa la versión de for-web instalada en lugar de la del ejemplo. Comprueba primero y luego aplica.",
+  "toolbox_screen_step3": "Recarga el cliente (CE: Ctrl+F5). Para revertir, restaura la copia completa de web-custom. Comprueba la compatibilidad después de actualizar el frontend.",
+  "toolbox_patch_order": "Si usas varios parches, aplícalos en este orden: pantalla compartida → inicio de sesión → sonidos. El parche de pantalla copia archivos originales y podría sobrescribir los cambios previos del paquete."
 }

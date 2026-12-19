@@ -102,5 +102,12 @@
   "toolbox_login_compat": "Template based on for-web 0.19.1. The CSS selector is version-dependent.",
   "toolbox_login_step1": "Requires Docker Compose and a current frontend copy already served from web-custom. Place patch-login.py in the scripts subdirectory, and custom.css, custom.js and your own logo.jpg in web-custom/assets/custom.",
   "toolbox_login_step2": "Edit the greeting and logo in custom.css and optionally the settings in custom.js. Links and language are unchanged by default. From the Stoat directory, check first, then apply.",
-  "toolbox_login_step3": "Reload the client (CE: Ctrl+F5). To undo, copy index.html.before-login-patch to index.html or restore the original frontend copy. Check the selector and reapply after updates."
+  "toolbox_login_step3": "Reload the client (CE: Ctrl+F5). To undo, copy index.html.before-login-patch to index.html or restore the original frontend copy. Check the selector and reapply after updates.",
+  "toolbox_screen_title": "Extended screen sharing",
+  "toolbox_screen_copy": "Three additional quality profiles for your own instance. Server resolution limits are preserved; bitrates are configurable.",
+  "toolbox_screen_compat": "Approach tested on for-web 0.19.1. The script aborts if the bundle structure differs.",
+  "toolbox_screen_step1": "Requires Docker Compose with the web service running and a current frontend copy already served from web-custom. Back up the entire web-custom directory. Place both files in the scripts subdirectory of your Stoat installation.",
+  "toolbox_screen_step2": "Adjust bitrates in profiles.yml if desired. Use the actual installed for-web version instead of the example version. Check first, then apply.",
+  "toolbox_screen_step3": "Reload the client (CE: Ctrl+F5). Restore the full web-custom backup to undo. Recheck compatibility after frontend updates.",
+  "toolbox_patch_order": "If using multiple patches, apply in this order: screen sharing → login page → sounds. The screen sharing patch copies original assets and would otherwise overwrite earlier bundle changes."
 }

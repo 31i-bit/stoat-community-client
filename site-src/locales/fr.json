@@ -102,5 +102,12 @@
   "toolbox_login_compat": "Modèle basé sur for-web 0.19.1. Le sélecteur CSS dépend de la version.",
   "toolbox_login_step1": "Nécessite Docker Compose et une copie actuelle du frontend déjà servie depuis web-custom. Placez patch-login.py dans scripts, puis custom.css, custom.js et votre logo.jpg dans web-custom/assets/custom.",
   "toolbox_login_step2": "Modifiez le message et le logo dans custom.css ainsi que les options de custom.js si nécessaire. Les liens et la langue restent inchangés par défaut. Depuis le répertoire Stoat, vérifiez puis appliquez.",
-  "toolbox_login_step3": "Rechargez le client (CE : Ctrl+F5). Pour annuler, copiez index.html.before-login-patch vers index.html ou restaurez le frontend original. Vérifiez le sélecteur et réappliquez après les mises à jour."
+  "toolbox_login_step3": "Rechargez le client (CE : Ctrl+F5). Pour annuler, copiez index.html.before-login-patch vers index.html ou restaurez le frontend original. Vérifiez le sélecteur et réappliquez après les mises à jour.",
+  "toolbox_screen_title": "Partage d’écran étendu",
+  "toolbox_screen_copy": "Trois profils de qualité supplémentaires pour votre instance. Les limites de résolution du serveur sont conservées et les débits sont réglables.",
+  "toolbox_screen_compat": "Méthode testée sur for-web 0.19.1. Le script s'arrête si la structure du bundle diffère.",
+  "toolbox_screen_step1": "Nécessite Docker Compose avec le service web actif et une copie actuelle du frontend déjà servie depuis web-custom. Sauvegardez tout le répertoire web-custom. Placez les deux fichiers dans le sous-répertoire scripts de votre installation Stoat.",
+  "toolbox_screen_step2": "Ajustez les débits dans profiles.yml si nécessaire. Utilisez la version for-web réellement installée au lieu de celle de l'exemple. Vérifiez puis appliquez.",
+  "toolbox_screen_step3": "Rechargez le client (CE : Ctrl+F5). Pour annuler, restaurez la sauvegarde complète de web-custom. Vérifiez la compatibilité après une mise à jour du frontend.",
+  "toolbox_patch_order": "Si vous utilisez plusieurs correctifs, appliquez-les dans cet ordre : partage d’écran → page de connexion → sons. Le correctif du partage d’écran copie les fichiers originaux et écraserait sinon les modifications précédentes du bundle."
 }

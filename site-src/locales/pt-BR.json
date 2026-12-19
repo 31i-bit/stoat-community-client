@@ -102,5 +102,12 @@
   "toolbox_login_compat": "Modelo baseado no for-web 0.19.1. O seletor CSS depende da versão.",
   "toolbox_login_step1": "Requer Docker Compose e uma cópia atual do frontend já servida de web-custom. Coloque patch-login.py em scripts e custom.css, custom.js e seu logo.jpg em web-custom/assets/custom.",
   "toolbox_login_step2": "Personalize a saudação e o logotipo em custom.css e as opções em custom.js, se desejar. Links e idioma permanecem inalterados por padrão. No diretório do Stoat, verifique primeiro e depois aplique.",
-  "toolbox_login_step3": "Recarregue o cliente (CE: Ctrl+F5). Para desfazer, copie index.html.before-login-patch para index.html ou restaure o frontend original. Verifique o seletor e reaplique após atualizações."
+  "toolbox_login_step3": "Recarregue o cliente (CE: Ctrl+F5). Para desfazer, copie index.html.before-login-patch para index.html ou restaure o frontend original. Verifique o seletor e reaplique após atualizações.",
+  "toolbox_screen_title": "Compartilhamento de tela ampliado",
+  "toolbox_screen_copy": "Três perfis adicionais de qualidade para sua instância. Os limites de resolução do servidor são preservados e as taxas de bits são configuráveis.",
+  "toolbox_screen_compat": "Método testado no for-web 0.19.1. O script interrompe a execução se a estrutura do pacote for diferente.",
+  "toolbox_screen_step1": "Requer Docker Compose com o serviço web ativo e uma cópia atual do frontend já servida de web-custom. Faça backup de todo o web-custom. Coloque os dois arquivos na subpasta scripts da instalação Stoat.",
+  "toolbox_screen_step2": "Ajuste as taxas de bits em profiles.yml se necessário. Use a versão real do for-web instalado em vez da versão de exemplo. Verifique primeiro e depois aplique.",
+  "toolbox_screen_step3": "Recarregue o cliente (CE: Ctrl+F5). Para desfazer, restaure o backup completo de web-custom. Verifique a compatibilidade após atualizações do frontend.",
+  "toolbox_patch_order": "Se usar vários patches, aplique-os nesta ordem: compartilhamento de tela → página de login → sons. O patch de compartilhamento copia os arquivos originais e sobrescreveria alterações anteriores no pacote."
 }

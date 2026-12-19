@@ -102,5 +102,12 @@
   "toolbox_login_compat": "القالب مبني على for-web 0.19.1. يعتمد محدد CSS على الإصدار.",
   "toolbox_login_step1": "يتطلب Docker Compose ونسخة حديثة من الواجهة تُقدَّم بالفعل من web-custom. ضع patch-login.py في المجلد scripts، وضع custom.css وcustom.js وصورتك logo.jpg في web-custom/assets/custom.",
   "toolbox_login_step2": "عدّل الترحيب والشعار في custom.css والإعدادات الاختيارية في custom.js. لا تتغير الروابط واللغة افتراضياً. من مجلد Stoat افحص أولاً ثم طبّق.",
-  "toolbox_login_step3": "أعد تحميل العميل (CE: Ctrl+F5). للتراجع انسخ index.html.before-login-patch إلى index.html أو استعد نسخة الواجهة الأصلية. تحقق من المحدد وأعد التطبيق بعد التحديثات."
+  "toolbox_login_step3": "أعد تحميل العميل (CE: Ctrl+F5). للتراجع انسخ index.html.before-login-patch إلى index.html أو استعد نسخة الواجهة الأصلية. تحقق من المحدد وأعد التطبيق بعد التحديثات.",
+  "toolbox_screen_title": "مشاركة شاشة موسعة",
+  "toolbox_screen_copy": "ثلاثة ملفات جودة إضافية لخادمك. تبقى حدود دقة الخادم محفوظة ويمكن ضبط معدلات البت.",
+  "toolbox_screen_compat": "تم اختبار الطريقة على for-web 0.19.1. يتوقف السكربت إذا اختلفت بنية الحزمة.",
+  "toolbox_screen_step1": "يتطلب Docker Compose مع تشغيل خدمة web ونسخة حديثة من الواجهة تُقدَّم من web-custom. أنشئ نسخة احتياطية للمجلد web-custom بالكامل. ضع الملفين في المجلد scripts ضمن تثبيت Stoat.",
+  "toolbox_screen_step2": "عدّل معدلات البت في profiles.yml عند الحاجة. استخدم الإصدار المثبت من for-web بدلاً من الإصدار المثال. افحص أولاً ثم طبّق.",
+  "toolbox_screen_step3": "أعد تحميل العميل (CE: Ctrl+F5). للتراجع استعد النسخة الاحتياطية الكاملة من web-custom. تحقق من التوافق بعد تحديث الواجهة.",
+  "toolbox_patch_order": "عند استخدام عدة تصحيحات، طبّقها بالترتيب: مشاركة الشاشة ← صفحة تسجيل الدخول ← الأصوات. ينسخ تصحيح مشاركة الشاشة الملفات الأصلية وإلا سيستبدل التغييرات السابقة في الحزمة."
 }
