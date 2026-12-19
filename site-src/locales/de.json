@@ -84,5 +84,17 @@
   "description": "Stoat Download für Windows 10 und 11: unabhängige Community Edition für Stoat Desktop mit Selfhost, Push-to-Talk, globalen Hotkeys und H.264/H.265-Screensharing.",
   "language_label": "Sprache",
   "codec_caption": "Video-Codecs",
-  "codec_alt": "Screenshot der Video-Codec-Einstellungen"
+  "codec_alt": "Screenshot der Video-Codec-Einstellungen",
+  "toolbox_nav": "Selfhost-Werkzeuge",
+  "toolbox_lead": "Erprobte Hilfsmittel für deine eigene Stoat-Instanz – unabhängig vom verwendeten Client.",
+  "toolbox_sound_title": "Eigene Stoat-Sounds",
+  "toolbox_sound_copy": "Ersetze acht stumme oder unerwünschte Ereignistöne durch deine eigenen WAV-Dateien. Die individuellen Soundeinstellungen bleiben erhalten; ein neuer Frontend-Build ist nicht nötig.",
+  "toolbox_sound_compat": "Verfahren auf for-web 0.19.1 erprobt. Das Skript prüft die Bundle-Struktur und bricht bei Abweichungen ab.",
+  "toolbox_download": "Sound-Patch herunterladen",
+  "toolbox_setup": "Installation und Wiederherstellung",
+  "toolbox_step1": "Lege das Skript in das Verzeichnis deiner Stoat-Installation. Erstelle dort den Ordner sounds und verwende eigene oder frei nutzbare WAV-Dateien mit folgenden Namen.",
+  "toolbox_step2": "Binde das Verzeichnis im Caddy-Dienst deiner Docker-Compose-Datei schreibgeschützt ein. Ergänze im Caddyfile innerhalb der Stoat-Domain vor dem allgemeinen Frontend-Handler den folgenden Pfad. Prüfe die Konfiguration und erstelle nur den Caddy-Container neu, wenn eine kurze Unterbrechung möglich ist.",
+  "toolbox_step3": "Das Skript benötigt Python 3 und eine persistente, vom Webserver ausgelieferte Frontend-Kopie (standardmäßig web-custom). Falls dein Verzeichnis anders heißt, gib seinen Pfad als Argument an. Führe es nach anderen Web-Patches aus.",
+  "toolbox_step4": "Lade den Client neu (CE: Strg+F5) und teste die Töne in den Soundeinstellungen. Ersetze anschließend die WAV-Dateien nach Belieben. Nach einem Frontend-Update den Patch erneut anwenden.",
+  "toolbox_rollback": "Zur Wiederherstellung die vom Skript erzeugten .before-sound-patch-Sicherungen von JavaScript und Service Worker für dasselbe Bundle zurückkopieren oder das ursprüngliche Frontend neu bereitstellen. Vor Änderungen ein Backup erstellen."
 }

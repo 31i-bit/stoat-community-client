@@ -84,5 +84,17 @@
   "description": "Baixe Stoat para Windows 10 e 11: cliente comunitário independente com auto-hospedagem, PTT, atalhos globais e compartilhamento de tela H.264/H.265.",
   "language_label": "Idioma",
   "codec_caption": "Codecs de vídeo",
-  "codec_alt": "Captura das configurações de codecs de vídeo"
+  "codec_alt": "Captura das configurações de codecs de vídeo",
+  "toolbox_nav": "Ferramentas de auto-hospedagem",
+  "toolbox_lead": "Utilitários testados para sua própria instância Stoat, independentemente do cliente usado.",
+  "toolbox_sound_title": "Sons personalizados do Stoat",
+  "toolbox_sound_copy": "Substitua oito sons de eventos silenciosos ou indesejados por seus próprios arquivos WAV. As preferências individuais de áudio são preservadas; não é necessário recompilar o frontend.",
+  "toolbox_sound_compat": "Método testado no for-web 0.19.1. O script verifica a estrutura do bundle e interrompe a execução se houver diferenças.",
+  "toolbox_download": "Baixar patch de sons",
+  "toolbox_setup": "Instalação e restauração",
+  "toolbox_step1": "Coloque o script no diretório de instalação do Stoat. Crie nele uma pasta sounds e coloque seus arquivos WAV ou arquivos com licença livre usando os nomes a seguir.",
+  "toolbox_step2": "Monte o diretório como somente leitura no serviço Caddy do Docker Compose. No Caddyfile, adicione o caminho a seguir dentro do bloco do site Stoat, antes do manipulador geral do frontend. Valide a configuração e recrie apenas o Caddy quando uma breve interrupção for aceitável.",
+  "toolbox_step3": "O script requer Python 3 e uma cópia persistente do frontend servida pelo seu servidor web (web-custom por padrão). Se usar outro diretório, informe o caminho como argumento. Execute após os outros patches web.",
+  "toolbox_step4": "Recarregue o cliente (CE: Ctrl+F5) e teste os sons nas configurações de áudio. Depois, altere os WAV como desejar. Reaplique o patch após atualizações do frontend.",
+  "toolbox_rollback": "Para desfazer, restaure os backups .before-sound-patch do JavaScript e do service worker do mesmo bundle ou implante novamente o frontend original. Faça backup antes das alterações."
 }

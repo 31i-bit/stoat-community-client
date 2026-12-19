@@ -84,5 +84,17 @@
   "description": "Télécharger Stoat pour Windows 10 et 11 : client communautaire indépendant avec auto-hébergement, Push-to-Talk, raccourcis globaux et partage d’écran H.264/H.265.",
   "language_label": "Langue",
   "codec_caption": "Codecs vidéo",
-  "codec_alt": "Capture des réglages des codecs vidéo"
+  "codec_alt": "Capture des réglages des codecs vidéo",
+  "toolbox_nav": "Outils d’auto-hébergement",
+  "toolbox_lead": "Des outils éprouvés pour votre propre instance Stoat, quel que soit le client utilisé.",
+  "toolbox_sound_title": "Sons Stoat personnalisés",
+  "toolbox_sound_copy": "Remplacez huit sons d’événements silencieux ou indésirables par vos propres fichiers WAV. Les préférences sonores sont conservées ; aucune recompilation de l’interface n’est nécessaire.",
+  "toolbox_sound_compat": "Méthode testée avec for-web 0.19.1. Le script vérifie la structure du bundle et s’arrête en cas de différence.",
+  "toolbox_download": "Télécharger le correctif audio",
+  "toolbox_setup": "Installation et restauration",
+  "toolbox_step1": "Placez le script dans le répertoire d’installation de Stoat. Créez-y un dossier sounds contenant vos fichiers WAV ou des fichiers sous licence libre portant les noms suivants.",
+  "toolbox_step2": "Montez le répertoire en lecture seule dans le service Caddy de Docker Compose. Ajoutez le chemin suivant dans le bloc du site Stoat du Caddyfile avant le gestionnaire général de l’interface. Validez la configuration et recréez uniquement Caddy lorsqu’une courte interruption est acceptable.",
+  "toolbox_step3": "Le script nécessite Python 3 et une copie persistante de l’interface servie par votre serveur web (web-custom par défaut). Si votre répertoire diffère, indiquez son chemin en argument. Exécutez le script après les autres correctifs web.",
+  "toolbox_step4": "Rechargez le client (CE : Ctrl+F5) et testez les sons dans les paramètres audio. Vous pouvez ensuite remplacer les WAV à votre guise. Réappliquez le correctif après chaque mise à jour de l’interface.",
+  "toolbox_rollback": "Pour revenir en arrière, restaurez les sauvegardes .before-sound-patch de JavaScript et du service worker du même bundle ou redéployez l’interface d’origine. Effectuez une sauvegarde avant toute modification."
 }

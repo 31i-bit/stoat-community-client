@@ -84,5 +84,17 @@
   "description": "Scarica Stoat per Windows 10 e 11: client comunitario indipendente con self-hosting, Push-to-Talk, scorciatoie globali e condivisione schermo H.264/H.265.",
   "language_label": "Lingua",
   "codec_caption": "Codec video",
-  "codec_alt": "Schermata delle impostazioni dei codec video"
+  "codec_alt": "Schermata delle impostazioni dei codec video",
+  "toolbox_nav": "Strumenti per il self-hosting",
+  "toolbox_lead": "Utilità collaudate per la tua istanza Stoat, indipendentemente dal client utilizzato.",
+  "toolbox_sound_title": "Suoni Stoat personalizzati",
+  "toolbox_sound_copy": "Sostituisci otto suoni evento silenziosi o indesiderati con i tuoi file WAV. Le preferenze audio individuali restano invariate; non serve ricompilare il frontend.",
+  "toolbox_sound_compat": "Metodo provato su for-web 0.19.1. Lo script controlla la struttura del bundle e si interrompe in caso di differenze.",
+  "toolbox_download": "Scarica la patch audio",
+  "toolbox_setup": "Installazione e ripristino",
+  "toolbox_step1": "Posiziona lo script nella directory di installazione di Stoat. Crea al suo interno una cartella sounds con file WAV propri o con licenza libera, usando i nomi seguenti.",
+  "toolbox_step2": "Monta la directory in sola lettura nel servizio Caddy di Docker Compose. Nel Caddyfile aggiungi il seguente percorso nel blocco del sito Stoat prima del gestore generale del frontend. Verifica la configurazione e ricrea soltanto Caddy quando è accettabile una breve interruzione.",
+  "toolbox_step3": "Lo script richiede Python 3 e una copia persistente del frontend servita dal tuo web server (web-custom per impostazione predefinita). Se la directory è diversa, passa il percorso come argomento. Eseguilo dopo le altre patch web.",
+  "toolbox_step4": "Ricarica il client (CE: Ctrl+F5) e prova i suoni nelle impostazioni audio. In seguito puoi cambiare i file WAV a piacere. Riapplica la patch dopo gli aggiornamenti del frontend.",
+  "toolbox_rollback": "Per annullare, ripristina i backup .before-sound-patch di JavaScript e service worker relativi allo stesso bundle oppure ridistribuisci il frontend originale. Esegui un backup prima di modificare."
 }

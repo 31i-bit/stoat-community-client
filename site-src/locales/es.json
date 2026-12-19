@@ -84,5 +84,17 @@
   "description": "Descarga Stoat para Windows 10 y 11: cliente comunitario independiente con autoalojamiento, PTT, atajos globales y pantalla compartida H.264/H.265.",
   "language_label": "Idioma",
   "codec_caption": "Códecs de vídeo",
-  "codec_alt": "Captura de la configuración de códecs de vídeo"
+  "codec_alt": "Captura de la configuración de códecs de vídeo",
+  "toolbox_nav": "Herramientas de autoalojamiento",
+  "toolbox_lead": "Utilidades probadas para tu propia instancia de Stoat, independientemente del cliente que utilices.",
+  "toolbox_sound_title": "Sonidos personalizados de Stoat",
+  "toolbox_sound_copy": "Sustituye ocho sonidos de eventos silenciosos o no deseados por tus propios archivos WAV. Se conservan las preferencias individuales y no hace falta recompilar la interfaz.",
+  "toolbox_sound_compat": "Método probado con for-web 0.19.1. El script comprueba la estructura del paquete y se detiene si encuentra diferencias.",
+  "toolbox_download": "Descargar parche de sonido",
+  "toolbox_setup": "Instalación y restauración",
+  "toolbox_step1": "Coloca el script en el directorio de instalación de Stoat. Crea allí la carpeta sounds con archivos WAV propios o de licencia libre con estos nombres.",
+  "toolbox_step2": "Monta el directorio en modo de solo lectura en el servicio Caddy de Docker Compose. Añade la siguiente ruta dentro del bloque del sitio Stoat en Caddyfile, antes del controlador general de la interfaz. Valida la configuración y recrea solo Caddy cuando puedas aceptar una interrupción breve.",
+  "toolbox_step3": "El script requiere Python 3 y una copia persistente de la interfaz servida por tu servidor web (web-custom por defecto). Si usas otro directorio, pasa su ruta como argumento. Ejecútalo después de otros parches web.",
+  "toolbox_step4": "Recarga el cliente (CE: Ctrl+F5) y prueba los sonidos en sus ajustes. Luego puedes cambiar los WAV a tu gusto. Vuelve a aplicar el parche tras actualizar la interfaz.",
+  "toolbox_rollback": "Para deshacer los cambios, restaura las copias .before-sound-patch de JavaScript y del service worker del mismo paquete o vuelve a desplegar la interfaz original. Haz una copia de seguridad antes de modificar."
 }

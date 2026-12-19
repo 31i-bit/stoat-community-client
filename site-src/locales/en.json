@@ -84,5 +84,17 @@
   "description": "Stoat download for Windows 10 and 11: independent Community Edition for Stoat Desktop with self-hosted server support, push-to-talk, global hotkeys and H.264/H.265 screen sharing.",
   "language_label": "Language",
   "codec_caption": "Video codecs",
-  "codec_alt": "Screenshot of video codec settings"
+  "codec_alt": "Screenshot of video codec settings",
+  "toolbox_nav": "Self-hosting tools",
+  "toolbox_lead": "Proven utilities for your own Stoat instance, regardless of which client you use.",
+  "toolbox_sound_title": "Custom Stoat sounds",
+  "toolbox_sound_copy": "Replace eight silent or unwanted event sounds with your own WAV files. Individual sound preferences are preserved; no frontend rebuild is required.",
+  "toolbox_sound_compat": "Approach tested on for-web 0.19.1. The script checks the bundle structure and stops if it differs.",
+  "toolbox_download": "Download sound patch",
+  "toolbox_setup": "Installation and rollback",
+  "toolbox_step1": "Place the script in your Stoat installation directory. Create a sounds folder there with your own or freely licensed WAV files using the following names.",
+  "toolbox_step2": "Mount the directory read-only in the Caddy service of your Docker Compose file. In the Caddyfile, add the following path inside the Stoat site block before the general frontend handler. Validate the configuration and recreate only Caddy when a short interruption is acceptable.",
+  "toolbox_step3": "The script requires Python 3 and a persistent frontend copy served by your web server (web-custom by default). If your directory differs, pass its path as an argument. Run this after other web patches.",
+  "toolbox_step4": "Reload the client (CE: Ctrl+F5) and test the sounds in the sound settings. You can then change the WAV files as desired. Reapply the patch after frontend updates.",
+  "toolbox_rollback": "To roll back, restore the JavaScript and service worker .before-sound-patch backups for the same bundle, or redeploy the original frontend. Back up before making changes."
 }

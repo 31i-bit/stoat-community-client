@@ -84,5 +84,17 @@
   "description": "Pobierz Stoat dla Windows 10 i 11: niezależny klient społecznościowy z obsługą własnych serwerów, PTT, globalnych skrótów i udostępniania ekranu H.264/H.265.",
   "language_label": "Język",
   "codec_caption": "Kodeki wideo",
-  "codec_alt": "Zrzut ekranu ustawień kodeków wideo"
+  "codec_alt": "Zrzut ekranu ustawień kodeków wideo",
+  "toolbox_nav": "Narzędzia dla własnego serwera",
+  "toolbox_lead": "Sprawdzone narzędzia dla własnej instancji Stoat, niezależnie od używanego klienta.",
+  "toolbox_sound_title": "Własne dźwięki Stoat",
+  "toolbox_sound_copy": "Zastąp osiem cichych lub niepożądanych dźwięków zdarzeń własnymi plikami WAV. Indywidualne ustawienia dźwięku pozostają bez zmian; przebudowa frontendu nie jest potrzebna.",
+  "toolbox_sound_compat": "Metoda sprawdzona z for-web 0.19.1. Skrypt weryfikuje strukturę pakietu i przerywa działanie w razie różnic.",
+  "toolbox_download": "Pobierz poprawkę dźwięku",
+  "toolbox_setup": "Instalacja i przywracanie",
+  "toolbox_step1": "Umieść skrypt w katalogu instalacji Stoat. Utwórz tam folder sounds i umieść własne lub swobodnie licencjonowane pliki WAV o poniższych nazwach.",
+  "toolbox_step2": "Zamontuj katalog tylko do odczytu w usłudze Caddy w Docker Compose. W Caddyfile dodaj poniższą ścieżkę wewnątrz bloku witryny Stoat przed ogólną obsługą frontendu. Sprawdź konfigurację i utwórz ponownie wyłącznie Caddy, gdy krótka przerwa jest dopuszczalna.",
+  "toolbox_step3": "Skrypt wymaga Python 3 i trwałej kopii frontendu udostępnianej przez serwer WWW (domyślnie web-custom). Jeśli używasz innego katalogu, podaj jego ścieżkę jako argument. Uruchom po pozostałych poprawkach webowych.",
+  "toolbox_step4": "Przeładuj klienta (CE: Ctrl+F5) i wypróbuj dźwięki w ustawieniach audio. Następnie możesz dowolnie zmieniać WAV. Ponownie zastosuj poprawkę po aktualizacji frontendu.",
+  "toolbox_rollback": "Aby cofnąć zmiany, przywróć kopie .before-sound-patch plików JavaScript i service worker dla tego samego pakietu lub wdróż oryginalny frontend. Zrób kopię zapasową przed zmianami."
 }

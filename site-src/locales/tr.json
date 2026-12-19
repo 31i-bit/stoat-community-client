@@ -84,5 +84,17 @@
   "description": "Windows 10 ve 11 için Stoat indir: kendi sunucunuza bağlanma, bas-konuş, genel kısayollar ve H.264/H.265 ekran paylaşımı sunan bağımsız topluluk istemcisi.",
   "language_label": "Dil",
   "codec_caption": "Video kodekleri",
-  "codec_alt": "Video kodek ayarlarının ekran görüntüsü"
+  "codec_alt": "Video kodek ayarlarının ekran görüntüsü",
+  "toolbox_nav": "Kendi sunucunuz için araçlar",
+  "toolbox_lead": "Hangi istemciyi kullanırsanız kullanın, kendi Stoat sunucunuz için denenmiş araçlar.",
+  "toolbox_sound_title": "Özel Stoat sesleri",
+  "toolbox_sound_copy": "Sekiz sessiz veya istenmeyen olay sesini kendi WAV dosyalarınızla değiştirin. Bireysel ses ayarları korunur; ön yüzü yeniden derlemeye gerek yoktur.",
+  "toolbox_sound_compat": "Yöntem for-web 0.19.1 ile denendi. Betik paket yapısını kontrol eder ve farklılık olduğunda durur.",
+  "toolbox_download": "Ses yamasını indir",
+  "toolbox_setup": "Kurulum ve geri alma",
+  "toolbox_step1": "Betiği Stoat kurulum dizinine yerleştirin. Orada sounds klasörünü oluşturun ve kendi WAV dosyalarınızı veya özgür lisanslı dosyaları aşağıdaki adlarla ekleyin.",
+  "toolbox_step2": "Docker Compose dosyasındaki Caddy hizmetine dizini salt okunur olarak bağlayın. Caddyfile içinde Stoat site bloğuna genel ön yüz işleyicisinden önce aşağıdaki yolu ekleyin. Yapılandırmayı doğrulayın ve kısa kesinti kabul edilebilir olduğunda yalnızca Caddy'yi yeniden oluşturun.",
+  "toolbox_step3": "Betik Python 3 ve web sunucunuzun sunduğu kalıcı bir ön yüz kopyası (varsayılan web-custom) gerektirir. Başka dizin kullanıyorsanız yolunu argüman olarak verin. Diğer web yamalarından sonra çalıştırın.",
+  "toolbox_step4": "İstemciyi yeniden yükleyin (CE: Ctrl+F5) ve ses ayarlarında sesleri deneyin. Ardından WAV dosyalarını istediğiniz gibi değiştirebilirsiniz. Ön yüz güncellemelerinden sonra yamayı yeniden uygulayın.",
+  "toolbox_rollback": "Geri almak için aynı paketin JavaScript ve service worker .before-sound-patch yedeklerini geri yükleyin veya özgün ön yüzü yeniden dağıtın. Değişikliklerden önce yedek alın."
 }
