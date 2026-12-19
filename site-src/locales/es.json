@@ -109,5 +109,6 @@
   "toolbox_screen_step1": "Requiere Docker Compose con el servicio web activo y una copia actual del frontend ya servida desde web-custom. Haz una copia de seguridad completa de web-custom. Coloca ambos archivos en el subdirectorio scripts de tu instalación Stoat.",
   "toolbox_screen_step2": "Ajusta las tasas de bits en profiles.yml si lo deseas. Usa la versión de for-web instalada en lugar de la del ejemplo. Comprueba primero y luego aplica.",
   "toolbox_screen_step3": "Recarga el cliente (CE: Ctrl+F5). Para revertir, restaura la copia completa de web-custom. Comprueba la compatibilidad después de actualizar el frontend.",
-  "toolbox_patch_order": "Si usas varios parches, aplícalos en este orden: pantalla compartida → inicio de sesión → sonidos. El parche de pantalla copia archivos originales y podría sobrescribir los cambios previos del paquete."
+  "toolbox_patch_order": "Si usas varios parches, aplícalos en este orden: pantalla compartida → inicio de sesión → sonidos. El parche de pantalla copia archivos originales y podría sobrescribir los cambios previos del paquete.",
+  "toolbox_risk_notice": "¡Usa estos scripts bajo tu propia responsabilidad!"
 }

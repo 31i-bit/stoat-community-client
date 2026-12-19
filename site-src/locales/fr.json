@@ -109,5 +109,6 @@
   "toolbox_screen_step1": "Nécessite Docker Compose avec le service web actif et une copie actuelle du frontend déjà servie depuis web-custom. Sauvegardez tout le répertoire web-custom. Placez les deux fichiers dans le sous-répertoire scripts de votre installation Stoat.",
   "toolbox_screen_step2": "Ajustez les débits dans profiles.yml si nécessaire. Utilisez la version for-web réellement installée au lieu de celle de l'exemple. Vérifiez puis appliquez.",
   "toolbox_screen_step3": "Rechargez le client (CE : Ctrl+F5). Pour annuler, restaurez la sauvegarde complète de web-custom. Vérifiez la compatibilité après une mise à jour du frontend.",
-  "toolbox_patch_order": "Si vous utilisez plusieurs correctifs, appliquez-les dans cet ordre : partage d’écran → page de connexion → sons. Le correctif du partage d’écran copie les fichiers originaux et écraserait sinon les modifications précédentes du bundle."
+  "toolbox_patch_order": "Si vous utilisez plusieurs correctifs, appliquez-les dans cet ordre : partage d’écran → page de connexion → sons. Le correctif du partage d’écran copie les fichiers originaux et écraserait sinon les modifications précédentes du bundle.",
+  "toolbox_risk_notice": "Utilisez ces scripts à vos propres risques !"
 }

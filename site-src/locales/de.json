@@ -109,5 +109,6 @@
   "toolbox_screen_step1": "Voraussetzung: Docker Compose mit laufendem web-Dienst und einer aktuellen, bereits ausgelieferten Kopie in web-custom. Sichere das gesamte Verzeichnis web-custom. Lege beide Dateien im Unterordner scripts deiner Stoat-Installation ab.",
   "toolbox_screen_step2": "Passe bei Bedarf die Bitraten in profiles.yml an. Verwende die tatsächlich installierte for-web-Version statt der Beispielversion. Prüfe zuerst, dann wende den Patch an.",
   "toolbox_screen_step3": "Lade den Client neu (CE: Strg+F5). Zur Wiederherstellung spiele die vollständige Sicherung von web-custom ein. Nach einem Frontend-Update die Kompatibilität erneut prüfen.",
-  "toolbox_patch_order": "Wenn du mehrere Patches verwendest, wende sie in dieser Reihenfolge an: Bildschirmfreigabe → Anmeldeseite → Sounds. Der Bildschirmfreigabe-Patch übernimmt Original-Assets und würde sonst frühere Bundle-Änderungen überschreiben."
+  "toolbox_patch_order": "Wenn du mehrere Patches verwendest, wende sie in dieser Reihenfolge an: Bildschirmfreigabe → Anmeldeseite → Sounds. Der Bildschirmfreigabe-Patch übernimmt Original-Assets und würde sonst frühere Bundle-Änderungen überschreiben.",
+  "toolbox_risk_notice": "Benutzung der Skripte auf eigene Gefahr!"
 }

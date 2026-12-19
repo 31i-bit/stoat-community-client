@@ -109,5 +109,6 @@
   "toolbox_screen_step1": "Wymaga Docker Compose z działającą usługą web i aktualną kopią frontendu udostępnianą z web-custom. Wykonaj kopię zapasową całego web-custom. Umieść oba pliki w podkatalogu scripts instalacji Stoat.",
   "toolbox_screen_step2": "W razie potrzeby dostosuj przepływności w profiles.yml. Użyj faktycznie zainstalowanej wersji for-web zamiast przykładowej. Najpierw sprawdź, potem zastosuj.",
   "toolbox_screen_step3": "Przeładuj klienta (CE: Ctrl+F5). Aby cofnąć zmiany, przywróć pełną kopię web-custom. Po aktualizacji frontendu ponownie sprawdź zgodność.",
-  "toolbox_patch_order": "Przy kilku poprawkach stosuj kolejność: udostępnianie ekranu → strona logowania → dźwięki. Poprawka udostępniania ekranu kopiuje oryginalne pliki i inaczej nadpisałaby wcześniejsze zmiany w pakiecie."
+  "toolbox_patch_order": "Przy kilku poprawkach stosuj kolejność: udostępnianie ekranu → strona logowania → dźwięki. Poprawka udostępniania ekranu kopiuje oryginalne pliki i inaczej nadpisałaby wcześniejsze zmiany w pakiecie.",
+  "toolbox_risk_notice": "Używasz tych skryptów na własne ryzyko!"
 }

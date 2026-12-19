@@ -109,5 +109,6 @@
   "toolbox_screen_step1": "web hizmeti çalışan Docker Compose ve web-custom üzerinden zaten sunulan güncel bir ön yüz kopyası gerekir. web-custom dizininin tamamını yedekleyin. Her iki dosyayı Stoat kurulumundaki scripts alt dizinine yerleştirin.",
   "toolbox_screen_step2": "Gerekirse profiles.yml içinde bit hızlarını ayarlayın. Örnek sürüm yerine gerçekten kurulu for-web sürümünü kullanın. Önce kontrol edin, sonra uygulayın.",
   "toolbox_screen_step3": "İstemciyi yeniden yükleyin (CE: Ctrl+F5). Geri almak için web-custom tam yedeğini geri yükleyin. Ön yüz güncellemelerinden sonra uyumluluğu kontrol edin.",
-  "toolbox_patch_order": "Birden fazla yama kullanıyorsanız sırayla uygulayın: ekran paylaşımı → giriş sayfası → sesler. Ekran paylaşımı yaması özgün dosyaları kopyalar ve aksi hâlde önceki paket değişikliklerinin üzerine yazar."
+  "toolbox_patch_order": "Birden fazla yama kullanıyorsanız sırayla uygulayın: ekran paylaşımı → giriş sayfası → sesler. Ekran paylaşımı yaması özgün dosyaları kopyalar ve aksi hâlde önceki paket değişikliklerinin üzerine yazar.",
+  "toolbox_risk_notice": "Bu betikleri kullanmanın tüm riski size aittir!"
 }
